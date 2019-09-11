@@ -1,6 +1,6 @@
 ## What's the difference compared to an original version of gitbucket-ci-plugin
 
-Original version of gitbucket-ci-plugin is not able to run a build on merge of pull reequests.
+Original version of gitbucket-ci-plugin is not able to run a build on merge of pull requests.
 
 This version of gitbucket-ci-plugin is able to run a build when we merge a pull requests.
 
